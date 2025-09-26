@@ -285,3 +285,6 @@ http-transport-reqwest = ["gix/blocking-http-transport-reqwest"]
 
 [lints]
 workspace = true
+
+[patches.crates-io]
+rustix = { version = "1.0.8", git = "https://github.com/neuschaefer/rustix", branch = "a64be-1.0.8" }
